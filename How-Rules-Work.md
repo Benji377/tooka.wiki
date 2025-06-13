@@ -1,5 +1,9 @@
 Rules are the **backbone of Tooka** — they tell Tooka **which files to match** and **what actions to take**. Everything you do with Tooka revolves around defining and executing rules.
 
+---
+
+## 🧠 Rules
+
 Rules are written in **YAML**, and once submitted to the CLI, Tooka stores them in a centralized `rules.yaml` file.
 The location of this file is set in your [configuration](https://github.com/Benji377/tooka/wiki/Configuration).
 
