@@ -1,5 +1,3 @@
-# 💻 Using the CLI
-
 Tooka's CLI is designed to be simple and intuitive. Here’s an overview of available commands and how to use them in your workflow.
 
 ---
