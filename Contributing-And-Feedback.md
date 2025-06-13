@@ -6,7 +6,7 @@ Tooka is a personal open-source project, and your feedback or contributions can 
 
 If you have suggestions, bug reports, or feature ideas but don’t want to open a GitHub issue, you can submit feedback anonymously through this form:
 
-👉 **[Submit Feedback](TODO)**
+👉 **[Submit Feedback](https://tally.so/r/mBVyLe)**
 
 You can also join the conversation here on GitHub:
 
