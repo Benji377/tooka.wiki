@@ -1,0 +1,5 @@
+- Installation
+- First run / dry-run safety
+- Example command
+- Using the rule builder
+- CLI overview (--help, template, etc.)
