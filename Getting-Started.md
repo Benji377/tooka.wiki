@@ -14,7 +14,7 @@ The website offers:
 * A list of **officially supported package managers**
 
 > [!NOTE]
-> Don’t see your preferred package manager listed? Feel free to [open an issue](https://github.com/Benji377/tooka/issues), and I’ll take a look!
+> Don’t see your preferred package manager listed? Feel free to [open an issue](https://github.com/tooka-org/cli/issues), and I’ll take a look!
 
 ---
 
@@ -80,5 +80,5 @@ Let’s walk through your first Tooka session:
 ## 📘 Learn More
 
 To learn how rules work and how to customize them, continue to:
-👉 [How Rules Work](https://github.com/Benji377/tooka/wiki/How-Rules-Work)
+👉 [How Rules Work](https://github.com/tooka-org/cli/wiki/How-Rules-Work)
 
