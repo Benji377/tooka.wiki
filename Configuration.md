@@ -18,7 +18,7 @@ tooka config --reset    # Reset config to defaults
 
 * **`--locate`**: Outputs the config file location so you can inspect or edit it manually.
 * **`--show`**: Displays the current configuration, including log and rules paths.
-* **`--reset`**: Restores the config to its default values using either the system defaults or any [environment variables](https://github.com/Benji377/tooka/wiki/Using-the-CLI#-environment-variables) you’ve defined.
+* **`--reset`**: Restores the config to its default values using either the system defaults or any [environment variables](https://github.com/tooka-org/cli/wiki/Using-the-CLI#-environment-variables) you’ve defined.
 
 ---
 
@@ -37,9 +37,9 @@ tooka config --reset    # Reset config to defaults
 
 | OS          | Path                                                              |
 | ----------- | ----------------------------------------------------------------- |
-| **Linux**   | `~/.config/github.benji377/tooka/config.yaml`                     |
-| **Windows** | `%APPDATA%\github.benji377\tooka\config.yaml`                     |
-| **macOS**   | `~/Library/Application Support/github.benji377/tooka/config.yaml` |
+| **Linux**   | `~/.config/github.tooka-org/tooka/config.yaml`                     |
+| **Windows** | `%APPDATA%\github.tooka-org\tooka\config.yaml`                     |
+| **macOS**   | `~/Library/Application Support/github.tooka-org/tooka/config.yaml` |
 
 ---
 
