@@ -10,14 +10,14 @@ If you have suggestions, bug reports, or feature ideas but don’t want to open 
 
 You can also join the conversation here on GitHub:
 
-- 💬 [GitHub Discussions](https://github.com/Benji377/tooka/discussions)
-- 🐞 [GitHub Issues](https://github.com/Benji377/tooka/issues)
+- 💬 [GitHub Discussions](https://github.com/orgs/tooka-org/discussions)
+- 🐞 [GitHub Issues](https://github.com/tooka-org/cli/issues)
 
 ---
 
 ## 🛠 Project Structure & Setup
 
-Tooka is written entirely in **Rust** and organized as a **Cargo Workspace** with two crates:
+Tooka is written entirely in **Rust** and organized with two main crates:
 
 - [`tooka-core`](https://crates.io/crates/tooka-core): Contains all the core logic and can be used as a standalone library.
 - `tooka-cli`: The actual command-line interface built on top of `tooka-core`.
@@ -45,7 +45,7 @@ To get started:
 
 If you’ve found a bug or have an idea for a new feature:
 
-- Open a [GitHub Issue](https://github.com/Benji377/tooka/issues)
+- Open a [GitHub Issue](https://github.com/tooka-org/cli/issues)
 - Use the correct template (bug, enhancement, etc.)
 - For bugs: include log files, steps to reproduce, and expected behavior
 
