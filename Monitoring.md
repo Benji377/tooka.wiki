@@ -1,7 +1,3 @@
-# Monitoring Feature
-
-## Overview
-
 The monitoring feature allows tooka to automatically watch folders and execute sorting at specified time intervals. This enables a "set it and forget it" workflow where folders are continuously organized in the background.
 
 ## Commands
